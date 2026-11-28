@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F0E6"/><stop offset="100%" stop-color="#E6D8C5"/></linearGradient>
+    <linearGradient id="jaipurBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2D6A9F"/><stop offset="55%" stop-color="#1D4B7A"/><stop offset="100%" stop-color="#133457"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="505" rx="135" ry="22" fill="#302923" opacity="0.16"/>
+  <path d="M350 115 L450 115 L440 185 C505 225 535 320 495 430 L470 492 L330 492 L305 430 C265 320 295 225 360 185 Z" fill="url(#jaipurBlue)" stroke="#0F2944" stroke-width="3"/>
+  <ellipse cx="400" cy="115" rx="50" ry="11" fill="#4BA3C7" stroke="#0F2944" stroke-width="2"/>
+  <g stroke="#E9F6FA" stroke-width="3" fill="none">
+    <path d="M322 280 Q400 315 478 280"/>
+    <path d="M312 355 Q400 390 488 355"/>
+    <circle cx="400" cy="322" r="22"/><circle cx="350" cy="318" r="14"/><circle cx="450" cy="318" r="14"/>
+  </g>
+  <path d="M335 452 L465 452" stroke="#D5A85C" stroke-width="6"/>
+</svg>
