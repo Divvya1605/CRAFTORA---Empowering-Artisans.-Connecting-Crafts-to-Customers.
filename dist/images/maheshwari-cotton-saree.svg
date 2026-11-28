@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F2E9"/>
+      <stop offset="100%" stop-color="#EDE2D2"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D5A48"/>
+      <stop offset="100%" stop-color="#1E3F32"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89643"/>
+      <stop offset="50%" stop-color="#E5BF78"/>
+      <stop offset="100%" stop-color="#C28D38"/>
+    </linearGradient>
+    <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6h12M6 0v12" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="495" rx="250" ry="38" fill="#302923" opacity="0.09"/>
+  <g transform="translate(155 110) rotate(-3 245 190)">
+    <rect x="0" y="20" width="490" height="330" rx="18" fill="url(#sage)" stroke="#173328" stroke-width="2"/>
+    <rect x="0" y="20" width="490" height="330" rx="18" fill="url(#weave)"/>
+    <rect x="0" y="46" width="490" height="32" fill="url(#gold)" opacity="0.92"/>
+    <rect x="0" y="294" width="490" height="38" fill="url(#gold)" opacity="0.92"/>
+    <path d="M12 46 Q24 38 36 46 T60 46 T84 46 T108 46 T132 46 T156 46 T180 46 T204 46 T228 46 T252 46 T276 46 T300 46 T324 46 T348 46 T372 46 T396 46 T420 46 T444 46 T468 46" fill="none" stroke="#254C3D" stroke-width="2.5"/>
+    <path d="M12 294 Q24 284 36 294 T60 294 T84 294 T108 294 T132 294 T156 294 T180 294 T204 294 T228 294 T252 294 T276 294 T300 294 T324 294 T348 294 T372 294 T396 294 T420 294 T444 294 T468 294" fill="none" stroke="#254C3D" stroke-width="2.5"/>
+    <rect x="42" y="105" width="406" height="162" rx="8" fill="#254C3D" opacity="0.45"/>
+    <g fill="#D5A85C" opacity="0.75">
+      <circle cx="110" cy="145" r="5"/><circle cx="195" cy="145" r="5"/><circle cx="280" cy="145" r="5"/><circle cx="365" cy="145" r="5"/>
+      <circle cx="152" cy="195" r="5"/><circle cx="237" cy="195" r="5"/><circle cx="322" cy="195" r="5"/>
+      <circle cx="110" cy="242" r="5"/><circle cx="195" cy="242" r="5"/><circle cx="280" cy="242" r="5"/><circle cx="365" cy="242" r="5"/>
+    </g>
+    <path d="M490 50 L515 56 M490 66 L515 72 M490 82 L515 88 M490 302 L515 308 M490 318 L515 324" stroke="#D5A85C" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

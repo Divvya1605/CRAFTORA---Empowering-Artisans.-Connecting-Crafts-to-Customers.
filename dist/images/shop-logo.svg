@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="120" fill="#F5EFE6"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#C76B45" stroke-width="6"/>
+  <circle cx="120" cy="120" r="96" fill="none" stroke="#D5A85C" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M120 55 C140 82 145 108 120 132 C95 108 100 82 120 55 Z" fill="#C76B45"/>
+  <path d="M120 132 C148 110 174 114 176 136 C158 152 135 148 120 132 Z" fill="#254C3D"/>
+  <path d="M120 132 C92 110 66 114 64 136 C82 152 105 148 120 132 Z" fill="#254C3D"/>
+  <path d="M74 162 Q120 144 166 162" fill="none" stroke="#D5A85C" stroke-width="4" stroke-linecap="round"/>
+  <text x="120" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#302923">MLC</text>
+</svg>
